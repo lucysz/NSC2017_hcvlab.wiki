@@ -1,3 +1,14 @@
+# 05/30/2017
+Finishing all the analysis of demographic group information and find the relationship(dependent or independent) between any two pairs of factor of interest using Chi-square test in RStudio: WIC, Fuel Assist, MassHealth, Level of Income, Language, Transportation, Living Area. 
+And use Tableau to plot the 8 most significantly dependent factors among the 14 pairs of significantly dependent pairs. 
+We spent the whole day writing the report of what we have down so far and what the conclusion we can draw from the analysis we made. The report will be finished by noon tomorrow and will be sent to Northampton Survival Center. We hope more data would be provided in the future. 
+Summary: 
+In the previous 2 weeks, we cleaned up the data and made the analysis. We used the linear regression and Tableau to figure out the relationship between # of people coming each day and the weather of that day, the relationship between the time that people waited before intake time and the weather of that day. Both of the two tests yielded insignificant p-value and we could not reject the null hypothesis. 
+Then we used quadratic discriminant analysis(QDA) to test how much our model could predict the demographic information if we know the weather of a certain day. However, by comparing the training and test data, our model only predicts 44%. 
+The last thing we did was comparing two factors of interest and check the relationship between the two factors(independent or dependent). We used Chi-square test for testing each pair of the factors of interest and found out 14 pairs of significantly dependent factors of interest. We used Tableau to plot the factors and the bar plots were included in the report that we sent to the survival center. Car vs. Northampton is the most significantly dependent pair, Health insurance vs. Income, Level of income vs. Language are the following two. 
+*Bonus point: we also find a interesting pattern within each month. If we make the x-axis to be the date in each month and the y-axis to be the # of people coming each day, the data points have a upward sloping trend, which means people are most likely come at the end of each month. We hope the pattern would be more obvious if we have enough data. 
+
+
 # 05/26/2017
 
 We added new columns: English.speaker, car, level.of.num.of.ppl, and Northampton using R. English.speaker categorizes the data into English speaker or not (TRUE/FALSE) using language.spoken.at.home. car categorizes the data into people driving a car or not (TRUE/FALSE). level.of.num.of.ppl uses the total average of number of people who came that day to compare num.of.people.that.day per date (Less/Average/Above). Northampton categorizes the data into living in Northampton or not, using town....Temp..means.homeless. (TRUE/FALSE). We are now trying to compare information in certain demographic groups, such as the difference between the health insurance of English and non-English speaker, etc. 
