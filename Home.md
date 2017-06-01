@@ -1,3 +1,13 @@
+# 05/31/2017
+Finished writing the report for the survival center and uploaded on the slack group for proof reading.   
+Here are some thoughts that we have after doing the analysis and the tests:  
+  
+More data is needed to find the effect of weather(rain or not rain) on number of people coming each day and people’s waiting time. For the data we have and the test we have done so far, we cannot conclude that there is a relationship between weather and number of people coming each day and people’s waiting time.   
+
+There are noticeable correlation between demographical features, such as the relationship between language spoken at home and income per capita.  
+  
+More people tend to come when the date is approaching the end of a month. The center could work on convincing people to come at different dates and therefore avoid too many people coming on certain days. However, since only two months of data are available, we cannot conclude that the increasing trend will occur in every single month.
+
 # 05/30/2017
 Finishing all the analysis of demographic group information and find the relationship(dependent or independent) between any two pairs of factor of interest using Chi-square test in RStudio: WIC, Fuel Assist, MassHealth, Level of Income, Language, Transportation, Living Area.   
 
