@@ -1,9 +1,9 @@
-#06/09/2017
+# 06/09/2017
 
 Today we got the data from 15th to 26th of May and we combined the data with the first 15 days of May. I have also recorded the weather data(rain/not rain) for each day and each time period. I am also thinking about recording the predected weather data into the file but as we started to collect the weather forcast reported data on May 23rd, only 3 days available in May, doing analysis of people's psychological factor is kind of meaningless. We would continue collecting the data and wait for the data in June. Something we are thinking about to play with the data:  
-1. Doing the same thing we did for the data in April and first half of May to the whole data set we have right now.   
+<b>1. Doing the same thing we did for the data in April and first half of May to the whole data set we have right now.   
 2. QDA analysis with the previous dataset only predicted about 44% of the test data, we would like to do the analysis again with a liitle bit larger dataset. If it still predicts less than half of the test data, then quadratic model probably is not a appropriate model.   
-3. Coming up with some of the questions and unclear points about the survival center and preparing these questions for the visit to survival center. 
+3. Coming up with some of the questions and unclear points about the survival center and preparing these questions for the visit to survival center. </b>
 
 
 # 06/08/2017
