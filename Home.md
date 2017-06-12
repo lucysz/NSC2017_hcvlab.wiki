@@ -1,3 +1,14 @@
+#06/09/2017
+
+Today we got the data from 15th to 26th of May and we combined the data with the first 15 days of May. I have also recorded the weather data(rain/not rain) for each day and each time period. I am also thinking about recording the predected weather data into the file but as we started to collect the weather forcast reported data on May 23rd, only 3 days available in May, doing analysis of people's psychological factor is kind of meaningless. We would continue collecting the data and wait for the data in June. Something we are thinking about to play with the data:  
+1. Doing the same thing we did for the data in April and first half of May to the whole data set we have right now.   
+2. QDA analysis with the previous dataset only predicted about 44% of the test data, we would like to do the analysis again with a liitle bit larger dataset. If it still predicts less than half of the test data, then quadratic model probably is not a appropriate model.   
+3. Coming up with some of the questions and unclear points about the survival center and preparing these questions for the visit to survival center. 
+
+
+# 06/08/2017
+The reason that more people tend to come when the date is approaching the end of a month is that many of people have the food stamps which are distributed to each family at the beginning of each month. When people run out of the food stamp, they will come to the survival center for the help of nutrition and food supply. Today we combined the analysis with the food stamp data we have. We put the data into the tableau and filter the scatterplot using stamp so that we checked the correlation between the date and the number of people coming each day separately for people with food stamp and people with out. We saw that the trend line for people without food stamp is flat without much fluctuation within one month but for the people with food stamp, the trend line is dramatically upward sloping. So we believe that the fluctuation of number of people coming each day is correlated with the food stamp.
+
 # 05/31/2017
 Finished writing the report for the survival center and uploaded on the slack group for proof reading.   
 Here are some thoughts that we have after doing the analysis and the tests:  
