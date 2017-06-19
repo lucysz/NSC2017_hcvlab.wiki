@@ -1,3 +1,6 @@
+# 06/15-16/2017
+   We tried to figure out the way to present the arrival time, intake time and check out time for each person on each day, kind of like the Gnatt Graph. We tried to present such graph using the library Timevis but we don't know how to separate one bar as two time periods and we could not make such graph in Tableau either. So we are doing the graph using D3 right now. We probably would use the d3.scaleTime() function and make y axis as indexes and z axis as the time. We will continue working on visualizing the data in next week. 
+
 # 06/14/2017
    Today we went to visit the Northampton Survival Center(NSC) and the trip helped me solve some really confusing points. For example, the arrival time was self-reported by people, which means we could not guarantee that the time was the true time they actually arrived. Some of them believed that the by reporting the arrival time early enough, they would have potential benefit, etc.   
    
